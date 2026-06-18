@@ -17,4 +17,13 @@
 ## Git Commands
 1. git init (git init -b main: to have initial branch as main and not master)
 2. git status
-3. git 
+3. git add 
+4. git log
+5. git commit -m ""
+```git
+[main (root-commit) 8f223c9] Initial Commit
+ 2 files changed, 21 insertions(+)
+ create mode 100644 README.md
+```
+- 8f223c9 is a checksum made using SHA-1 algorithm to monitor changes
+
